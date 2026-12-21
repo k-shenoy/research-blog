@@ -11,6 +11,11 @@ type Post = {
 // Only posts listed here are shown. Older drafts under app/blog/* stay unlisted.
 const posts: Post[] = [
   {
+    title: 'how much does an oreo cost?',
+    date: 'December 21, 2026',
+    slug: 'how-much-does-an-oreo-cost',
+  },
+  {
     title: 'what changes made me more productive?',
     date: 'November 5, 2026',
     slug: 'what-changes-made-me-more-productive',

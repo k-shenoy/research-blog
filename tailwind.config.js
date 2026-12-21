@@ -11,6 +11,12 @@ module.exports = {
         DEFAULT: {
           css: {
             maxWidth: 'none',
+            blockquote: {
+              fontWeight: 'normal',
+              fontStyle: 'normal',
+            },
+            'blockquote p:first-of-type::before': { content: 'none' },
+            'blockquote p:last-of-type::after': { content: 'none' },
           },
         },
       },

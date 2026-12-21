@@ -33,7 +33,7 @@ const components = {
   figcaption: (props: any) => <figcaption {...props} className="text-center text-sm dark:text-gray-400 light-mode:text-gray-500 mt-3 italic" />,
   figure: (props: any) => <figure {...props} className="my-8" />,
   code: (props: any) => <code className="dark:bg-slate-800 light-mode:bg-gray-100 dark:text-emerald-300 light-mode:text-emerald-600 px-1 py-0.5 rounded text-sm" {...props} />,
-  blockquote: (props: any) => <blockquote className="border-l-4 border-emerald-500 pl-4 py-1 italic dark:text-gray-400 light-mode:text-gray-500" {...props} />,
+  blockquote: (props: any) => <blockquote className="border-l-4 border-emerald-500 pl-4 py-1 dark:text-gray-400 light-mode:text-gray-500" {...props} />,
 }
 
 export default function MDXContent({ children }: { children: React.ReactNode }) {
