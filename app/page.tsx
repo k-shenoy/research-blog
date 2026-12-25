@@ -8,13 +8,13 @@ export default function Home() {
 
       <div className="space-y-6">
         <p className="main-text">
-          I currently work at Redwood Research on reducing existential risk from AI.
+          i currently work at redwood research on reducing existential risk from ai.
         </p>
 
         {/* Grouped so the list sits tight under its lead-in, not a full paragraph gap away */}
         <div className="space-y-2">
           <p className="main-text">
-            Previously occupied by:
+            previously occupied by:
           </p>
           <ul className="main-text list-disc list-outside ml-5 space-y-1.5">
             <li>
@@ -28,7 +28,7 @@ export default function Home() {
         </div>
 
         <p className="main-text">
-          Can be reached at keshavsy[at]gmail[dot]com or message me on LinkedIn below.
+          can be reached at keshavsy[at]gmail[dot]com or message me on linkedin below.
         </p>
 
         <div className="flex gap-4 pt-2">
