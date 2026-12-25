@@ -28,7 +28,7 @@ export default function Home() {
         </div>
 
         <p className="main-text">
-          Can be reached at keshavsy[at]gmail[dot]com or <a href="https://calendly.com/keshavsy/30min" target="_blank" rel="noopener noreferrer" className="main-link">schedule a call with me here</a> or message me on LinkedIn below.
+          Can be reached at keshavsy[at]gmail[dot]com or message me on LinkedIn below.
         </p>
 
         <div className="flex gap-4 pt-2">
